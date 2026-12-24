@@ -1,76 +1,92 @@
-<a href="https://adim-jebali.github.io/Portfolio/">
-  <img src="assets/banner.svg" width="100%" alt="Adim Jebali, final-year mechatronics student at ENISo. I build robots that see, decide and move. Open to a 4-6 month robotics internship, February / March 2027.">
-</a>
-
 <p align="center">
-  <a href="https://adim-jebali.github.io/Portfolio/"><img src="assets/btn-portfolio.svg" height="44" alt="Open my portfolio"></a>&nbsp;
-  <a href="https://linkedin.com/in/adim-jebali"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:adim.jebali@eniso.u-sousse.tn"><img src="assets/btn-email.svg" height="44" alt="Email"></a>
+  <img src="assets/header.svg" width="100%" alt="Adim Jebali, Mechatronics Engineering Student, Robotics and Autonomous Systems">
 </p>
 
-I'm a mechatronics engineering student at **ENISo** (Sousse, Tunisia). I work on the full chain of an autonomous robot: perception, localization, planning, control, and the simulation that proves it works before any hardware moves.
+<p align="center">
+  <img src="assets/typing.svg" alt="Autonomous navigation, mobile manipulation, computer vision. Open to a 4-6 month internship from February 2027.">
+</p>
 
-## Projects in motion
+<p align="center">
+  <a href="https://adim-jebali.github.io/Portfolio/"><img src="assets/link-portfolio.svg" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/adim-jebali"><img src="assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:adim.jebali@eniso.u-sousse.tn"><img src="assets/link-email.svg" alt="Email"></a>
+</p>
 
-Real footage from the projects themselves.
+---
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/f1-twin.webp" width="100%" alt="Autonomous Formula 1 car driving in a Unity digital twin of Monza">
-      <h3>Autonomous F1 digital twin, Monza</h3>
-      A driverless F1 car in a Unity 6 twin of the circuit, driven by ROS 2 nodes in C++. A 100 Hz MPC follows a minimum-time trajectory on an EKF position estimate, with a <b>10 cm mean position error</b>.
-      <br><br><sub>ROS 2 · C++ · Unity · MPC · EKF · LiDAR</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/fleet-command.webp" width="100%" alt="Warehouse robots moving pallets in Gazebo">
-      <h3>Fleet Command, LLM multi-robot coordination</h3>
-      Plain-language orders become verified transport missions for three warehouse robots. The operator confirms every plan before it runs. Docking error of <b>0.9 cm or less</b> in the demo.
-      <br><br><sub>ROS 2 · Nav2 · Gazebo · LLM · Python</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/webots-arm.webp" width="100%" alt="Robotic arm picking parts from a conveyor in Webots">
-      <h3>Vision-guided robotic arm</h3>
-      A Webots arm that adapts its grasp to the orientation of each part on the conveyor, using a YOLOv3-OBB detector with <b>95% orientation recognition</b>.
-      <br><br><sub>Webots · Python · C · OpenCV · YOLO</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/deathring.webp" width="100%" alt="Combat robots fighting in the Deathring arena">
-      <h3>Deathring, ENISo Smart Challenge</h3>
-      Led a team of <b>15 people</b> to build Tunisia's largest combat-robot arena, 8 m × 8 m. I wired the industrial cabinets, automated the system and led the technical direction.
-      <br><br><sub>Leadership · Automation · Industrial wiring</sub>
-    </td>
-  </tr>
-</table>
+### 👋 About me
 
-<p align="center"><a href="https://adim-jebali.github.io/Portfolio/#projects"><b>Full videos, architecture and results on my portfolio →</b></a></p>
+Final-year mechatronics engineering student at **ENISo** (Sousse, Tunisia). I design autonomous systems where perception, decision and control have to work as one, and I like the part where a simulation becomes a system you can rely on.
 
-## Code you can read here
+- 🔭 **Currently working on:** visual navigation with foundation models (NoMaD, ViNT) on a simulated mobile robot
+- 🎯 **Looking for:** a **4-6 month end-of-studies internship from February 2027** in robotics or autonomous systems
+- 🌱 **Learning:** reinforcement learning, imitation learning and Isaac Lab
+- 🤝 **Open to collaborate on:** ROS 2 packages, simulation environments, mobile manipulation
+- 💬 **Ask me about:** ROS 2, Nav2, Behavior Trees, MoveIt 2, Gazebo, SolidWorks
+- 🌍 **Languages:** French (C1), English (B2), Arabic (native)
 
-| Repository | What it does |
-|:--|:--|
-| [**turtlebot3_pick_and_place**](https://github.com/Adim-Jebali/turtlebot3_pick_and_place) | Patrol, detect, approach, grasp, deliver: mobile manipulation run by a Behavior Tree, with Nav2, MoveIt and YOLO (98% detection rate) |
-| [**Autonomous-mobile-robot-**](https://github.com/Adim-Jebali/Autonomous-mobile-robot-) | Mecanum AMR in Gazebo: kinematics in C++, SLAM mapping, Nav2 navigation and vision-based line following |
-| [**Portfolio**](https://github.com/Adim-Jebali/Portfolio) | My website, where a small robot maps the page with its LiDAR while you read |
+---
 
-## Experience
+### 💼 Experience
 
-| Year | Role | What I built |
-|:--|:--|:--|
-| **2026** | Engineering intern, **Enova Robotics** | A complete pick-and-place pipeline: 8 ROS 2 nodes, a Behavior Tree with emergency-stop priority, and a visual-servoing approach |
-| **2025** | Engineering intern, **DRÄXLMAIER** | The architecture and Gazebo digital twin of an industrial logistics AMR, with SLAM and Nav2 |
+| Role | Company | Period | Highlights |
+|:--|:--|:--|:--|
+| **Engineering Intern** | Enova Robotics | Jul – Aug 2026 | Mobile manipulation in ROS 2: 8 independent nodes, a Behavior Tree with emergency-stop priority, visual servoing with a 15 cm safety stop |
+| **Engineering Intern** | DRÄXLMAIER | Jun – Jul 2025 | Architecture of an industrial logistics AMR, robot and factory modeled in Gazebo, SLAM and Nav2 validated on critical scenarios |
 
-## Toolbox
+---
 
-| Field | Tools |
-|:--|:--|
-| **Robotics** | ROS 2, Nav2, SLAM Toolbox, MoveIt 2, Behavior Trees, RViz |
-| **Control and localization** | MPC, EKF sensor fusion, LiDAR localization, path planning, CasADi / IPOPT |
-| **AI and vision** | YOLO, OpenCV, PyTorch, U-Net, reinforcement and imitation learning, LLM, NoMaD, ViNT |
-| **Embedded and automation** | STM32, FreeRTOS, Arduino, CAN, SPI, I2C, UART, TIA Portal |
-| **Simulation** | Gazebo, Webots, MuJoCo, Isaac Sim, Isaac Lab, Unity 6 |
-| **Languages and tools** | C / C++, Python, MATLAB / Simulink, JavaScript, Git, Docker, Linux, SolidWorks (CSWP) |
+### 🚀 Featured work
 
-I speak French (C1), English (B2) and Arabic (native). If your team builds robots, [write to me](mailto:adim.jebali@eniso.u-sousse.tn), I usually reply within a day.
+- 🦾 **[TurtleBot3 pick and place](https://github.com/Adim-Jebali/turtlebot3_pick_and_place)**: patrol over 7 Nav2 waypoints, detection, two-stage approach, grasp and delivery, repeated without intervention. The README documents 4 integration failures traced back from ROS 2 logs, and how each was fixed. *ROS 2 · Nav2 · MoveIt · py_trees*
+- 🤖 **[Mecanum autonomous mobile robot](https://github.com/Adim-Jebali/Autonomous-mobile-robot-)**: a 7-package workspace with C++ mecanum kinematics and unit tests, SLAM mapping, Nav2 navigation, line following and a bridge for the real hardware. *ROS 2 · C++ · Python · Gazebo*
+- 🧭 **Visual navigation with a foundation model** *(in progress)*: reaching a goal given as an image, and comparing exploration with goal-directed driving. *NoMaD · ViNT · PyTorch*
+- 👁️ **Embedded object detection** *(in progress)*: per-class precision and recall, then latency on target after quantization. *Ultralytics YOLO · PyTorch*
+
+More projects, with videos and results, on [my portfolio](https://adim-jebali.github.io/Portfolio/).
+
+---
+
+### 🏆 Leadership
+
+- **Committee Lead, Deathring, ENISo Smart Challenge** (Dec 2025 – Jun 2026): coordinated 15 people, designed and wired the industrial cabinets, led the technical direction
+- **Logistics Manager, ENISo Team Robotics Club** (Jun 2025 – Jun 2026): project supplies, and validation of the electronics before every competition
+
+---
+
+### 🛠️ Tech stack
+
+**Languages**
+
+<p><img src="assets/icons-languages.svg" alt="C, C++, Python, JavaScript, HTML, MATLAB"></p>
+
+**Robotics and control**
+
+<p>
+  <img src="assets/icons-robotics.svg" alt="ROS 2, OpenCV, PyTorch, Unity"><br><br>
+  <img src="assets/badges-robotics.svg" alt="Nav2, MoveIt 2, SLAM Toolbox, Behavior Trees, MPC, EKF">
+</p>
+
+**AI and vision**
+
+<p><img src="assets/badges-ai.svg" alt="YOLO, U-Net, reinforcement learning, imitation learning, NoMaD and ViNT"></p>
+
+**Simulation**
+
+<p><img src="assets/badges-simulation.svg" alt="Gazebo, Webots, MuJoCo, Isaac Sim, Isaac Lab"></p>
+
+**Embedded and automation**
+
+<p><img src="assets/badges-embedded.svg" alt="STM32, FreeRTOS, TIA Portal, CAN, SPI, I2C, UART"></p>
+
+**Mechanical design**
+
+<p><img src="assets/badges-mechanical.svg" alt="SolidWorks CSWP, ANSYS"></p>
+
+**Tools and workflow**
+
+<p><img src="assets/icons-tools.svg" alt="Linux, Ubuntu, Docker, Git, GitHub"></p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="">
+</p>
