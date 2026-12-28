@@ -38,12 +38,69 @@ Final-year mechatronics engineering student at **ENISo** (Sousse, Tunisia). I de
 
 ### 🚀 Featured work
 
-- 🦾 **[TurtleBot3 pick and place](https://github.com/Adim-Jebali/turtlebot3_pick_and_place)**: patrol over 7 Nav2 waypoints, detection, two-stage approach, grasp and delivery, repeated without intervention. The README documents 4 integration failures traced back from ROS 2 logs, and how each was fixed. *ROS 2 · Nav2 · MoveIt · py_trees*
-- 🤖 **[Mecanum autonomous mobile robot](https://github.com/Adim-Jebali/Autonomous-mobile-robot-)**: a 7-package workspace with C++ mecanum kinematics and unit tests, SLAM mapping, Nav2 navigation, line following and a bridge for the real hardware. *ROS 2 · C++ · Python · Gazebo*
-- 🧭 **Visual navigation with a foundation model** *(in progress)*: reaching a goal given as an image, and comparing exploration with goal-directed driving. *NoMaD · ViNT · PyTorch*
-- 👁️ **Embedded object detection** *(in progress)*: per-class precision and recall, then latency on target after quantization. *Ultralytics YOLO · PyTorch*
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Adim-Jebali/f1-twin"><img src="assets/projects/f1-twin.webp" width="100%" alt="Autonomous Formula 1 car following Verstappen's real telemetry on a digital twin of Monza"></a>
+      <h3>Autonomous F1 digital twin, Monza</h3>
+      A driverless Formula 1 car on a Unity twin of Monza, driven by ROS 2 nodes in C++ and calibrated on real F1 telemetry. A 100 Hz MPC laps in <b>1:20.3 on its own position estimate</b>, with a 10 cm mean error. Estimating grip while driving, it finishes <b>35 of 40 randomized runs</b>.
+      <br><br><sub>ROS 2 · C++ · Unity · MPC · EKF · LiDAR · Digital twin</sub>
+      <br><br><a href="https://github.com/Adim-Jebali/f1-twin"><b>Code →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Adim-Jebali/fleet-command-ros2"><img src="assets/projects/fleet-command.webp" width="100%" alt="Three warehouse robots moving pallets in Gazebo, next to the live web dashboard"></a>
+      <h3>Fleet Command, LLM multi-robot coordination</h3>
+      Plain-language orders become verified transport missions for three warehouse robots. Nothing moves before the operator confirms. Docking error of <b>0.9 cm or less</b> in the demo.
+      <br><br><sub>ROS 2 · Nav2 · LLM · Gazebo · Python</sub>
+      <br><br><a href="https://github.com/Adim-Jebali/fleet-command-ros2"><b>Code →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Adim-Jebali/turtlebot3_pick_and_place"><img src="assets/projects/pick-and-place.webp" width="100%" alt="TurtleBot3 mobile robot with an OpenManipulator-X arm"></a>
+      <h3>Autonomous pick and place</h3>
+      Internship at Enova Robotics. Navigation, 3D localization and grasping in simulation, run by a Behavior Tree. YOLO trained on 280 images, with a <b>98% detection rate</b>.
+      <br><br><sub>ROS 2 · Nav2 · MoveIt 2 · YOLOv8 · OpenCV</sub>
+      <br><br><a href="https://github.com/Adim-Jebali/turtlebot3_pick_and_place"><b>Code →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://adim-jebali.github.io/Portfolio/#projects"><img src="assets/projects/hydrachain.webp" width="100%" alt="Simulated drones putting out fires on a building facade"></a>
+      <h3>HydraChain, firefighting drone team <i>(in progress)</i></h3>
+      Five drones and two ground robots put out facade fires, even after losing a drone. Provisional results in a fast simulator: <b>87.8% of missions succeeded</b>, against 83.5% for a hand-written rule.
+      <br><br><sub>ROS 2 · PX4 · Multi-agent RL · C++ · VLM</sub>
+      <br><br><a href="https://adim-jebali.github.io/Portfolio/#projects"><b>Details →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Adim-Jebali/Autonomous-mobile-robot-"><img src="assets/projects/amr.webp" width="100%" alt="Illustration of a mecanum mobile robot following a line in a warehouse"></a>
+      <h3>Industrial logistics robot (AMR)</h3>
+      Internship at DRÄXLMAIER. A reusable Gazebo digital twin of an industrial mobile robot, used to <b>validate critical scenarios</b> before any real deployment.
+      <br><br><sub>ROS 2 · SLAM · Nav2 · SolidWorks · C++</sub>
+      <br><br><a href="https://github.com/Adim-Jebali/Autonomous-mobile-robot-"><b>Code →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://adim-jebali.github.io/Portfolio/#projects"><img src="assets/projects/web-dashboard.webp" width="100%" alt="Browser dashboard showing the map built by the robot"></a>
+      <h3>Autonomous navigation and web dashboard</h3>
+      Led a team of 4. The robot is driven, mapped and supervised <b>in real time from a browser</b>, on top of its ROS 2 navigation stack.
+      <br><br><sub>ROS 2 · Nav2 · REST API · WebSocket · JavaScript</sub>
+      <br><br><a href="https://adim-jebali.github.io/Portfolio/#projects"><b>Details →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://adim-jebali.github.io/Portfolio/#projects"><img src="assets/projects/robotic-arm.webp" width="100%" alt="Robotic arm picking parts from a conveyor in Webots"></a>
+      <h3>Vision-guided robotic arm</h3>
+      A simulated arm that adapts its motion to the orientation of each part. Detector trained on 600 images, with <b>95% orientation recognition</b>.
+      <br><br><sub>Webots · YOLOv3-OBB · OpenCV · Python · C</sub>
+      <br><br><a href="https://adim-jebali.github.io/Portfolio/#projects"><b>Details →</b></a>
+    </td>
+  </tr>
+</table>
 
-More projects, with videos and results, on [my portfolio](https://adim-jebali.github.io/Portfolio/).
+**Also in progress:** visual navigation with a foundation model *(NoMaD, ViNT, PyTorch)*, and embedded object detection *(YOLO, quantization)*.
+
+<p align="center"><a href="https://adim-jebali.github.io/Portfolio/#projects"><b>Videos, architecture and results on my portfolio →</b></a></p>
 
 ---
 
